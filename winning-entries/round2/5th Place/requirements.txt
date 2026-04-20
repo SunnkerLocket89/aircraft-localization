@@ -121,7 +121,7 @@ pydocstyle==4.0.1
 pyDOE==0.3.8
 pyepsg==0.4.0
 pyflakes==2.2.0
-Pygments==2.6.1
+Pygments==2.20.0
 pylint==2.5.0
 pyModeS==2.4
 pymodes-opensky==1.0
