@@ -43,7 +43,7 @@ folium==0.10.0
 fsspec==0.7.3
 future==0.18.2
 fuzzywuzzy==0.18.0
-GDAL==2.2.4
+GDAL==3.13.0
 geographiclib==1.50
 geopandas==0.6.1
 geopy==1.20.0
